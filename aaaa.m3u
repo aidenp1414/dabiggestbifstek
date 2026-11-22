@@ -41,9 +41,6 @@ http://tv14s.xyz:8080/live/CqUvA2C/q99I1o8zPp/46699.m3u8
 #EXTINF:-1 tvg-id="Discovery Channel.us" tvg-logo="https://binged.net/logos/net/discovery.png" group-title="Entertainment",Discovery Channel
 http://tv14s.xyz:8080/live/CqUvA2C/q99I1o8zPp/46720.m3u8
 
-#EXTINF:-1 tvg-id="Bravo.us" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/1280px-Bravo_2024.svg.png" group-title="Entertainment",Bravo
-http://line.prim01.com:80/live/c6492efd73/a01499bdb987/45445.m3u8
-
 #EXTINF:-1 tvg-logo="https://binged.net/logos/net/cbs.png" group-title="Backup",WWAY CBS
 http://nocable.cc:8080/live/7ccCWP/745035/324604.m3u8
 
