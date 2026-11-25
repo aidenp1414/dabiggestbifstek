@@ -3,7 +3,7 @@
 # Built with the CODECS.COM Playlist Builder
 
 #EXTINF:-1 tvg-id="Fox News Channel.us" tvg-logo="https://funland.neocities.org/FOXN.png" group-title="Everything Fox",Fox News Channel
-https://velive.lat:443/live/ZONA53211/GEw8dv6hsU/423715.m3u8
+http://tv14s.xyz:8080/live/CqUvA2C/q99I1o8zPp/1818.m3u8
 
 #EXTINF:-1 tvg-id="AMC.us" tvg-logo="https://binged.net/logos/net/amc.png" group-title="Entertainment",AMC
 http://tv14s.xyz:8080/live/CqUvA2C/q99I1o8zPp/18925.m3u8
@@ -50,6 +50,6 @@ http://nocable.cc:8080/live/7ccCWP/745035/18925.m3u8
 #EXTINF:-1 tvg-logo="https://binged.net/logos/net/abc.png" group-title="Backup",WWAY ABC
 http://nocable.cc:8080/live/7ccCWP/745035/22990.m3u8
 
-#EXTINF:-1 tvg-logo="https://funland.neocities.org/FOXN.png" group-title="Backup",Fox News Channel
-http://nocable.cc:8080/live/7ccCWP/745035/1818.m3u8
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/2/fox-news-international-logo-png_seeklogo-489984.png" group-title="Backup",Fox News Channel
+http://tv14s.xyz:8080/live/CqUvA2C/q99I1o8zPp/135794.m3u8
 
