@@ -9,7 +9,7 @@ http://tv14s.xyz:8080/live/CqUvA2C/q99I1o8zPp/1818.m3u8
 http://tv14s.xyz:8080/live/CqUvA2C/q99I1o8zPp/18925.m3u8
 
 #EXTINF:-1 tvg-id="Bravo.us" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/960px-Bravo_2024.svg.png" group-title="Entertainment",Bravo
-https://zonacero.lat:443/live/ZONA53211/GEw8dv6hsU/416534.m3u8
+http://41.205.93.154/BRAVO/index.m3u8
 
 #EXTINF:-1 tvg-id="FOX.us" tvg-logo="https://funland.neocities.org/FOX.png" group-title="Everything Fox",FOX
 https://velive.lat:443/live/ZONA53211/GEw8dv6hsU/410173.m3u8
