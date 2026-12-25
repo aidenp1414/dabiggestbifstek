@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://www.open-epg.com/generate/SuptBKD8kS.xml" url-tvg="https://www.open-epg.com/generate/SuptBKD8kS.xml"
-#PLAYLIST:aaaa
+#PLAYLIST:my-playlist
 # Built with the CODECS.COM Playlist Builder
 
 #EXTINF:-1 tvg-id="Fox News Channel.us" tvg-logo="https://funland.neocities.org/FOXN.png" group-title="Everything Fox",Fox News Channel
@@ -55,4 +55,10 @@ http://nocable.cc:8080/live/7ccCWP/745035/22990.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/48/2/fox-news-international-logo-png_seeklogo-489984.png" group-title="Backup",Fox News Channel
 https://tvsen6.aynaott.com/foxnews/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/500px-TNT_Logo_2016.svg.png" group-title="Entertainment",TNT
+https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_4_1064000.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.pngkey.com/png/full/29-297431_tbs-logo.png" group-title="Entertainment",TBS
+https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_3_1464000.m3u8
 
