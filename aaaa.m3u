@@ -3,7 +3,7 @@
 # Built with the CODECS.COM Playlist Builder
 
 #EXTINF:-1 tvg-id="Fox News Channel.us" tvg-logo="https://funland.neocities.org/FOXN.png" group-title="Everything Fox",Fox News Channel
-http://172.110.220.61:80/Dave1234/Dave1234/648545.m3u8
+http://138.59.177.78:9999/play/a0fx/index.m3u8
 
 #EXTINF:-1 tvg-id="AMC.us" tvg-logo="https://binged.net/logos/net/amc.png" group-title="Entertainment",AMC
 http://tv14s.xyz:8080/live/CqUvA2C/q99I1o8zPp/18925.m3u8
