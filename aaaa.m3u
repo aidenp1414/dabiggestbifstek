@@ -21,7 +21,7 @@ https://velive.lat:443/live/ZONA53211/GEw8dv6hsU/416641.m3u8
 http://dn-tv.xyz/live/Dena8822/Pert6577/5985.m3u8
 
 #EXTINF:-1 tvg-id="ABC.us" tvg-logo="https://images.seeklogo.com/logo-png/26/2/abc-logo-png_seeklogo-269599.png" group-title="Entertainment",ABC
-http://23.131.184.10/live/Dena8822/Pert6577/235.m3u8
+http://23.237.104.27:8080/USA_ABC/index.m3u8
 
 #EXTINF:-1 tvg-id="Freeform.us" tvg-logo="https://binged.net/logos/net/freeform.png" group-title="Entertainment",Freeform
 http://beunm.yt:80/live/8654807957414587/93A729B6ECEF/71480.m3u8
